@@ -1,6 +1,6 @@
-> ### Explain the GUI
+### Explain the GUI
 
-> ### Video
+### Video
 
 ![gif](https://github.com/roee-tal/Final-project-part-2/blob/main/gif.gif)
 
